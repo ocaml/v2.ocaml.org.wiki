@@ -30,4 +30,4 @@
 
 * Community > Blogs. The hosting of the OCaml Planet should be consolidated into the ocamlweb server. The styling should be adjusted to use that of the ocamlweb project.
 
-`meetings.html` is pretty sparse. Are there many more, perhaps small regional groups (e.g. NYC OCaml Meetup)? Perhaps we should be adding ICFP and CUFP to the list, but they're not OCaml specific so maybe not.
+* `meetings.html` is pretty sparse. Are there many more, perhaps small regional groups (e.g. NYC OCaml Meetup)? Perhaps we should be adding ICFP and CUFP to the list, but they're not OCaml specific so maybe not.
