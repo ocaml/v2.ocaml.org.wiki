@@ -12,11 +12,11 @@
 
 * `tutorials.html` might be okay with a bit of restructuring. The bottom section titled simply "Tutorials" are ported from ocaml-tutorial.org. Many are not very complete. We should go through all of them, and mark those needing more work with a nice "under construction" icon, and all these should be moved to the bottom of the page with a request for contributions.
 
-* `FAQ.html` is empty. There are various OCaml FAQs on the internet, which should be merged into this single location.
+* `faq.html` is empty. There are various OCaml FAQs on the internet, which should be merged into this single location.
 
 * `books.html` is okay, but could be designed a bit better. Would be nice to have an icon of the cover of each book. Also, we should organize copies of all PDFs within the ocamlweb project (not in the repo, but directly on the server).
 
-* `videos/index.html` only has 3 videos. Are there more out there. How about all the videos Sylvain has made from past OCaml Users Meetings? We should organize all videos on a dedicated OCaml youtube account (or some such service), and link directly to that channel.
+* `videos.html` only has 3 videos. Are there more out there. How about all the videos Sylvain has made from past OCaml Users Meetings? We should organize all videos on a dedicated OCaml youtube account (or some such service), and link directly to that channel.
 
 * Use > Development tools on main page is unlinked.
 
