@@ -16,7 +16,7 @@
 
 9. `books.html` is okay, but could be designed a bit better. Would be nice to have an icon of the cover of each book. Also, we should organize copies of all PDFs within the ocamlweb project (not in the repo, but directly on the server).
 
-10. `videos.html` only has 3 videos. Are there more out there. How about all the videos Sylvain has made from past OCaml Users Meetings? We should organize all videos on a dedicated OCaml youtube account (or some such service), and link directly to that channel.
+10. `videos.html` only has 3 videos. Are there more out there? How about all the videos Sylvain has made from past OCaml Users Meetings? We should organize all videos on a dedicated OCaml youtube account (or some such service), and link directly to that channel.
 
 11. Use > Development tools on main page is unlinked.
 
