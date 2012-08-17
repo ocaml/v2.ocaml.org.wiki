@@ -1,6 +1,6 @@
-* Styling based on bootstrap needs to be applied across most pages. It is currently done for the banner and menu, but html content within pages is mostly un-styled still.
+1 Styling based on bootstrap needs to be applied across most pages. It is currently done for the banner and menu, but html content within pages is mostly un-styled still.
 
-* `description.html` page on What is OCaml needs to be more well written.
+1 `description.html` page on What is OCaml needs to be more well written.
 
 * `30mins.html` is empty. Let's delete this page if we don't already have a 30 minute tutorial written. The link to try.ocamlpro.com perhaps already covers this.
 
