@@ -1,2 +1,2 @@
-* [Assets](Assets)
-* [URL Scheme](URL-Scheme)
+* [Assets](wiki/Assets)
+* [URL Scheme](wiki/URL-Scheme)
