@@ -23,8 +23,11 @@ There are likely other things to think about which are not included yet (e.g the
 Best wishes,
 [Amir](https://github.com/amirmc)
 
+### GitHub Pull Request
 ![GitHub PR](images/github-pr.png)
 
+### CI Triage Page
 ![CI Triage Page](images/triage-page.png)
 
+### OPAM Package Page
 ![OPAM Package Page](images/package-page.png)
