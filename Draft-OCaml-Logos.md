@@ -1,4 +1,3 @@
-
 ## A New Logo for OCaml (work in progress)
 
 Please send any feedback to [Amir](https://github.com/amirmc).
@@ -11,6 +10,6 @@ Please send any feedback to [Amir](https://github.com/amirmc).
 
 **Mar 2012**
 
-As part of a discussion on #44
+As part of a discussion on https://github.com/ocaml/ocaml.org/issues/44
 
 ![Draft OCaml Logo](images/OCaml-grey_non-alpha-crop.png)
