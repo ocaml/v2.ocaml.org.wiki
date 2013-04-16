@@ -1,7 +1,7 @@
 
 ### Photoshop mockups for the OCaml.org design work
 
-These are some interim images of how the website will look. Things are still in flux but please do send feedback to Amir via the [infrastructure mailing list](#TODO).
+These are some interim images of how the website will look. Things are still in flux but please do send feedback to Amir via the [infrastructure mailing list](http://lists.ocaml.org/listinfo/infrastructure).
 
 NB: For some background and context (with links to screencasts), please see [Amir's blog post][].  For a clickable demo of the pages, please visit the [myBalsamiq page][] (although please read the notes on the blog post first).
 
@@ -12,13 +12,19 @@ Colour scheme for the banner is still being considered
 ### Learn pages
 Some of the Pages under the 'Learn' heading. 
 ![photoshop](images/designs-demo01/OCaml_Learning_About_V3.jpg)
+
+The 'Taste of OCaml' page
 ![photoshop](images/designs-demo01/OCaml-Learn_100Lines_V2_3Col_ToC.png)
+
+The Indusrial Users (or Companies) page
 ![photoshop](images/designs-demo01/OCaml-Learn_IndustrialUsers.png)
 
 
 ### Documentation Pages
-The Documentation landing page and the docs for Core
+The Documentation landing page
 ![photoshop](images/designs-demo01/OCaml_Documentation_Landing_V2.jpg)
+
+Example of a package doc page (in this case for Core)
 ![photoshop](images/designs-demo01/OCaml_Documentation_Core_V2.jpg)
 
 ### Platform page
