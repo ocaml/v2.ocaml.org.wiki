@@ -20,13 +20,13 @@ As part of a discussion on https://github.com/ocaml/ocaml.org/issues/44
 Please leave feedback at https://github.com/ocamllabs/sandbox-ocaml.org/issues/16
 
 **Image 02**
-![Draft OCaml Logo](OCaml-colour-updated02.png)
+![Draft OCaml Logo](images/OCaml-colour-updated02.png)
 
 **Image 03**
-![Draft OCaml Logo](OCaml-colour-updated03.png)
+![Draft OCaml Logo](images/OCaml-colour-updated03.png)
 
 **Image 04**
-![Draft OCaml Logo](OCaml-colour-updated04.png)
+![Draft OCaml Logo](images/OCaml-colour-updated04.png)
 
 **Image 05**
-![Draft OCaml Logo](OCaml-colour-updated05.png)
+![Draft OCaml Logo](images/OCaml-colour-updated05.png)
