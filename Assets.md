@@ -22,4 +22,4 @@ Administrators: Esther Baruk, Christophe Troestler, Ashish Agarwal, Thomas Gazag
 * Google Analytics is configured to track ocaml.org web statistics.
 * The associated YouTube account could be used for OCaml videos.
 * The email account should not be used.
-* Preferred account names would have been *ocaml.org*, *ocamlorg*, or *ocamlweb*, but all are taken and we don't know by who. The best name would *ocaml*, but Google requires account names to be at least 6 characters long.
+* Preferred account names would have been *ocaml.org*, *ocamlorg*, or *ocamlweb*, but all are taken and we don't know by who. The best name would be *ocaml*, but Google requires account names to be at least 6 characters long.
