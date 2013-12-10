@@ -19,6 +19,7 @@ It would be better to use the account _@ocaml_, but this is taken and unused, an
 
 ### Google _ocamlwebsite_ user
 Administrators: Esther Baruk, Christophe Troestler, Ashish Agarwal, Thomas Gazagnaire
-* The associated YouTube account can be used for OCaml videos.
-* Google Analytics can be configured to track ocaml.org web statistics.
-* The email account probably should not be used.
+* Google Analytics is configured to track ocaml.org web statistics.
+* The associated YouTube account could be used for OCaml videos.
+* The email account should not be used.
+* Preferred account names would have been *ocaml.org*, *ocamlorg*, or *ocamlweb*, but all are taken and we don't know by who. The best name would *ocaml*, but Google requires account names to be at least 6 characters long.
