@@ -2,6 +2,15 @@
 
 Please send any feedback to [Amir](https://github.com/amirmc).
 
+**Feb 2014**
+
+This incorporates the [feedback from the previous iteration](https://github.com/ocamllabs/sandbox-ocaml.org/issues/16) and is intended to be the final version of the logo.
+
+**RC1**
+![Draft OCaml Logo](images/OCaml-branding-RC1.png)
+
+****
+
 **Sep 2013**
 
 Please leave feedback at https://github.com/ocamllabs/sandbox-ocaml.org/issues/16
