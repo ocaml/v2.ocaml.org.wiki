@@ -6,6 +6,14 @@ Please send any feedback to [Amir](https://github.com/amirmc).
 
 This incorporates the [feedback from the previous iteration](https://github.com/ocamllabs/sandbox-ocaml.org/issues/16) and is intended to be the final version of the logo.
 
+**Final Version!**
+
+To get these images yourself, clone the repo and look under `images/OCaml-Branding`
+
+![New OCaml Logo](images/OCaml-Branding/Colour/PNG/colour-transparent-logo.png)
+
+****
+
 **RC1**
 ![Draft OCaml Logo](images/OCaml-branding-RC1.png)
 
