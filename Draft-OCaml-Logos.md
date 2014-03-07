@@ -8,7 +8,7 @@ This incorporates the [feedback from the previous iteration](https://github.com/
 
 **Final Version!**
 
-To get these images yourself, clone the repo and look under `images/OCaml-Branding`
+To get these images yourself, clone the repo and look under the folder `images/OCaml-Branding/` or [download a zip file](images/OCaml-Branding.zip).
 
 ![New OCaml Logo](images/OCaml-Branding/Colour/PNG/colour-transparent-logo.png)
 
