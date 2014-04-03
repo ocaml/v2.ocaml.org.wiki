@@ -1,4 +1,4 @@
-<pre>
+```
 Source files
   |
   | parsing (directory parsing/)
@@ -18,11 +18,11 @@ typed abstract syntax tree (file typing/typedtree.mli)
 the "lambda" intermediate language (file bytecomp/lambda.mli)
   |
   |
-  +-------> the bytecode compiler (directory bytecomp/)
-  |
+  ├────────> the bytecode compiler (directory bytecomp/)
+  │
   | low-level compilation: inlining, uncurrying, data representation,
   | register allocation, production of assembly code
-  | (directory asmcomp/)
+  │ (directory asmcomp/)
   v
 native executable
-</pre>
+```
