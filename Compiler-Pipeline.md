@@ -25,4 +25,4 @@ the "lambda" intermediate language (file bytecomp/lambda.mli)
   | (directory asmcomp/)
   v
 native executable
-<\pre>
+</pre>
