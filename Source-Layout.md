@@ -56,7 +56,7 @@ Native-code compiler and linker
 * [cmm.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/cmm.ml) / [cmm.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/cmm.mli)
 * [cmmgen.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/cmmgen.ml) / [cmmgen.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/cmmgen.mli)
 * [cmx_format.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/cmx_format.mli)
-[*codegen.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/codegen.ml) / [codegen.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/codegen.mli)
+* [codegen.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/codegen.ml) / [codegen.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/codegen.mli)
 * [coloring.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/coloring.ml) / [coloring.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/coloring.mli)
 * [comballoc.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/comballoc.ml) / [comballoc.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/comballoc.mli)
 * [compilenv.ml](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/compilenv.ml) / [compilenv.mli](https://github.com/ocaml/ocaml/tree/trunk/asmcomp/compilenv.mli)
