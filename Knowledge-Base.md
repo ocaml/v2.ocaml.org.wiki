@@ -8,6 +8,6 @@ Please feel free to flesh out anything you think you could contribute to.
 * [[Build Systems]]
 * [[Multicore Support]]
 
-##Available Libraries
+###Available Libraries
 * [[Standard Libraries]]
 * [[Graphics Libraries]]
