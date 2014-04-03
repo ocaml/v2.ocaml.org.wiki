@@ -7,3 +7,4 @@ Please feel free to flesh out anything you think you could contribute to.
 * [[Windows Support]]
 * [[Build Systems]]
 * [[Graphics Libraries]]
+* [[Multicore Support]]
