@@ -1,47 +1,45 @@
 ## Overview
 
-```
-├── asmcomp
-│   ├── amd64
-│   ├── arm
-│   ├── i386
-│   ├── power
-│   └── sparc
-├── asmrun
-├── boot
-├── build
-├── bytecomp
-├── byterun
-├── compilerlibs
-├── config
-├── debugger
-├── driver
-├── emacs
-├── experimental
-├── lex
-├── man
-├── ocamlbuild
-├── ocamldoc
-├── otherlibs
-│   ├── bigarray
-│   ├── dynlink
-│   ├── graph
-│   ├── num
-│   ├── str
-│   ├── systhreads
-│   ├── threads
-│   ├── unix
-│   ├── win32graph
-│   └── win32unix
-├── parsing
-├── stdlib
-├── testsuite
-├── tools
-├── toplevel
-├── typing
-├── utils
-└── yacc
-```
+* asmcomp
+  * amd64
+  * arm
+  * i386
+  * power
+  * sparc
+* asmrun
+* boot
+* build
+* bytecomp
+* byterun
+* compilerlibs
+* config
+* debugger
+* driver
+* emacs
+* experimental
+* lex
+* man
+* ocamlbuild
+* ocamldoc
+* otherlibs
+  * bigarray
+  * dynlink
+  * graph
+  * num
+  * str
+  * systhread
+  * threads
+  * unix
+  * win32graph
+  * win32unix
+* parsing
+* stdlib
+* testsuite
+* tools
+* toplevel
+* typing
+* utils
+* yacc
 
 ## Details
 
