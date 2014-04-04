@@ -13,4 +13,4 @@ Please feel free to flesh out anything you think you could contribute to.
 * [[Graphics Libraries]]
 
 ###OCaml.org
-* [[Ideas for improvements]]
+* [[Ideas for Ocaml.org improvements]]
