@@ -1,0 +1,1 @@
+Stephen Dolan proposed a sane design for Multicore at: http://www.cl.cam.ac.uk/~sd601/multicore.md
