@@ -12,7 +12,10 @@ The default way to build medium to large projects on Unix platforms has long sin
 ### ocamlbuild
 `ocamlbuild` is a relatively easy-to-use replacement for Makefiles that comes bundled along with OCaml. Advanced use of `ocamlbuild` involves creating a `_tags` file that specifies build rules for files and directories. More documentation can be found in the [OCaml manual](http://caml.inria.fr/pub/docs/manual-ocaml-400/manual032.html) or at the [ocamlbuild wiki](http://brion.inria.fr/gallium/index.php/Ocamlbuild).
 
-### oasis
+### OASIS
+[OASIS](http://oasis.forge.ocamlcore.org/) is a project modeled after Haskell's [Cabal](http://www.haskell.org/cabal/). It attempts to simplify the configure-build-install process for OCaml projects using [ocamlbuild](#ocamlbuild) as its internal build system. 
+
+OASIS also integrates well with [[OPAM]], OCaml's main package management system, using the [oasis2opam](https://github.com/ocaml/oasis2opam) utility.
 
 ### OCamlMakefile
 
