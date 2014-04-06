@@ -12,3 +12,4 @@ Please feel free to flesh out anything you think you could contribute to.
 * [[Standard Libraries]]
 * [[Graphics Libraries]]
 * [[GUI Libraries]]
+* [[Networking Libraries]]
