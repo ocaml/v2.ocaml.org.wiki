@@ -24,3 +24,15 @@ OASIS also integrates well with [[OPAM]], OCaml's main package management system
 [OMake](http://omake.metaprl.org/index.html) is a build system designed for scalability and portability. It uses a syntax similar to make utilities you may have used, but it features many additional enhancements.
 
 See the [guide](http://omake.metaprl.org/manual/omake.html).
+
+## Package Managers
+Package managers manage the automatic installation of software packages, libraries, and their dependencies. While operating systems such as Ubuntu or Mac OS have their own package managers, a common trend among languages recently has been to have language-specific package managers. This allows for uniformity along different platforms, greater flexibility and higher update frequencies than those provided by platform-specific package managers.
+
+### OPAM
+[OPAM](http://opam.ocaml.org/) is an extremely capable package manager that may be termed OCaml's central package management solution. Searching for a package is as easy as `opam search package_name`, while installing it involves only `opam install package_name`. OPAM can switch between different versions of the OCaml compiler, including the recent ability to try out any pull request submitted to the [OCaml github](https://github.com/ocaml/ocaml/pulls).
+One downside of OPAM is that Windows support is lacking (see [[Windows Support]])
+*NOTE: Does anyone know what exactly is missing in OPAM's Windows support? -YB*
+
+### WODI
+[WODI](http://wodi.forge.ocamlcore.org/) is a Windows port of the now-defunct [GODI](http://godi.camlcity.org/godi/index.html), a predecessor of OPAM. Since OPAM doesn't support Windows, this is the only package management option available to Windows users.
+*NOTE: Is this correct?*
