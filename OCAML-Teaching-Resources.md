@@ -1,6 +1,10 @@
 # Recommended Textbooks 
+
 [List of OCAML books](https://ocaml.org/learn/books.html)
+
+[Using, Understanding, and Unraveling The OCaml Language](http://pauillac.inria.fr/~remy/cours/appsem/ocaml.pdf) by [Didier Rémy](http://cristal.inria.fr/~remy/)
 # Lab
+
 
 ### IDEs
 
@@ -30,5 +34,7 @@
 
 ### Tutorials
 
-1.[ From UMass's CS691F Programming languages course](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
+1. [ From UMass's CS691F Programming languages course](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
+1. [OCaml Core turotials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
+1. [A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 
