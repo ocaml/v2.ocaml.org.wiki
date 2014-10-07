@@ -2,7 +2,7 @@
 [List of OCAML books](https://ocaml.org/learn/books.html)
 # Lab
 
-## IDEs
+### IDEs
 
 1. Eclipse
   * [OcaIDE](http://www.algo-prog.info/ocaide/index.php) [[1](http://www.princeton.edu/~crmarsh/ocaml_dev_environment/)] , [[2](http://www.seas.upenn.edu/~cis120e/ocaml_setup.shtml)]
@@ -16,19 +16,19 @@
   * [Vim from scartch](https://github.com/the-lambda-church/merlin/wiki/vim-from-scratch)
 
 
-## VM images
+### VM images
 
 1. [Ocaml 4.01 for MAC](http://caml.inria.fr/pub/distrib/ocaml-4.01/ocaml-4.01.0-intel.dmg)
 1. [Cornell's Linux VM VirtualBox image](https://cornell.app.box.com/s/acqwpvnidu5yq1osd8lb) ([more info here](http://www.cs.cornell.edu/courses/CS3110/2014sp/hw/0/ps0.pdf))
 1. [Princeton's Ubuntu VirtualBox VM](http://www.cs.princeton.edu/~cos326/Ubuntu326.ova) (more info on the course's [site ](http://www.cs.princeton.edu/courses/archive/fall14/cos326/resources.php))
 
-## Exercises
+### Exercises
 
 1. [99 Problems (solved) in OCaml](http://ocaml.org/learn/tutorials/99problems.html)
 1. [Examples and Exercises for the book "More OCaml"](https://github.com/johnwhitington/more-ocaml-exercises)
 1. [ From UMass's CS691F Programming languages course](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
 
-## Tutorials
+### Tutorials
 
 1.[ From UMass's CS691F Programming languages course](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
 
