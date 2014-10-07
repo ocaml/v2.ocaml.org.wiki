@@ -4,8 +4,4 @@
 1. [Cornell (CS3110)](http://www.cs.cornell.edu/courses/cs3110/2012sp/courseinfo.php)
 1. [UPenn (CIS120) ](http://www.seas.upenn.edu/~cis120/current/)
 1. [Princeton (COS326-12)](http://www.cs.princeton.edu/~dpw/courses/cos326-12/)
-
-Info sources: 
-
-http://philippewang.info/CL/?id=where_ocaml_is_used_for_teaching_purposes
-https://github.com/ocaml/ocaml.org/issues/119
+1. [UMass (CS691F)](http://people.cs.umass.edu/~arjun/courses/cs691f/)
