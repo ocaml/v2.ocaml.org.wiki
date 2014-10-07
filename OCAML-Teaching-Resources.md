@@ -2,7 +2,11 @@
 
 [List of OCAML books](https://ocaml.org/learn/books.html)
 
+
 [Using, Understanding, and Unraveling The OCaml Language](http://pauillac.inria.fr/~remy/cours/appsem/ocaml.pdf) by [Didier Rémy](http://cristal.inria.fr/~remy/)
+
+[Programmation du système Unix en Objective Caml](http://cristal.inria.fr/~remy/poly/system/camlunix/index.html) (in French)
+
 # Lab
 
 
