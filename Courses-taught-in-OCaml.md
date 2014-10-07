@@ -6,3 +6,6 @@
 1. [Princeton (COS326-12)](http://www.cs.princeton.edu/~dpw/courses/cos326-12/)
 1. [UMass (CS691F)](http://people.cs.umass.edu/~arjun/courses/cs691f/)
 1. [Brown (CS-17)](http://cs.brown.edu/courses/cs017/) (along with Racket, Scala and Java)
+1. [Université Paris-Diderot (pf5)](http://www.pps.univ-paris-diderot.fr/~treinen/teaching/pf5/)
+1. [University of California, San Diego (cse130-a/)](http://cseweb.ucsd.edu/classes/wi13/cse130-a/) (along with Python and Prolog)
+1. [University of Maryland (CMSC 330)](http://www.cs.umd.edu/class/spring2014/cmsc330/) (along with Ruby, Prolog, Java)
