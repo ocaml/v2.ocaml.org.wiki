@@ -9,9 +9,16 @@
 
 # Lab
 
+### Toolkits
+
+### OCaml installation
+
+1. [OPAM quick install](https://opam.ocaml.org/doc/Quick_Install.html)
+1. [Installation Instructions from Real World OCaml book](https://github.com/realworldocaml/book/wiki/Installation-Instructions)
 
 ### IDEs
 
+1. [Turn your editor into a full fledged OCaml IDE](https://opam.ocaml.org/blog/turn-your-editor-into-an-ocaml-ide/)
 1. Eclipse
   * [OcaIDE](http://www.algo-prog.info/ocaide/index.php) [[1](http://www.princeton.edu/~crmarsh/ocaml_dev_environment/)] , [[2](http://www.seas.upenn.edu/~cis120e/ocaml_setup.shtml)]
   * [OCaml Development Tools](http://ocamldt.free.fr/) (OCD)
