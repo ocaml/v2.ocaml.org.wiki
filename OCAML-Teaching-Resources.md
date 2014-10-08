@@ -2,10 +2,13 @@
 
 [List of OCAML books](https://ocaml.org/learn/books.html)
 
+[List of books](https://github.com/rizo/awesome-ocaml#books) on Awesome OCaml ripo
 
 [Using, Understanding, and Unraveling The OCaml Language](http://pauillac.inria.fr/~remy/cours/appsem/ocaml.pdf) by [Didier Rémy](http://cristal.inria.fr/~remy/)
 
 [Programmation du système Unix en Objective Caml](http://cristal.inria.fr/~remy/poly/system/camlunix/index.html) (in French)
+
+
 
 # Lab
 
@@ -48,4 +51,5 @@
 1. [ From UMass's CS691F Programming languages course](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
 1. [OCaml Core turotials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
 1. [A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
+1. [Beginner's guide to OCaml beginner's guides.](http://blog.nullspace.io/beginners-guide-to-ocaml-beginners-guides.html)
 
