@@ -10,3 +10,5 @@
 1. [University of California, San Diego (cse130-a/)](http://cseweb.ucsd.edu/classes/wi13/cse130-a/) (along with Python and Prolog)
 1. [University of Maryland (CMSC 330)](http://www.cs.umd.edu/class/spring2014/cmsc330/) (along with Ruby, Prolog, Java)
 1. [University of Cambridge (L28)](http://www.cl.cam.ac.uk/teaching/1415/L28/)
+1. [University of Illinois at Urbana-Champaign (CS 421](https://courses.engr.illinois.edu/cs421/)
+1. [University of Wrocław](https://international.uni.wroc.pl/en/course/functional-programming)
