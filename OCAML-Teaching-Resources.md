@@ -1,6 +1,6 @@
 # Recommended Textbooks 
 
-[List of OCAML books](https://ocaml.org/learn/books.html)
+[List of OCAML books](https://ocaml.org/learn/books.html) [More books](https://github.com/rizo/awesome-ocaml/tree/master/books)
 
 [List of books](https://github.com/rizo/awesome-ocaml#books) on Awesome OCaml ripo
 
