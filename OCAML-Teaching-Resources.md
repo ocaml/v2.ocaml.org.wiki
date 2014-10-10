@@ -4,6 +4,12 @@
 
 [List of books](https://github.com/rizo/awesome-ocaml#books) on Awesome OCaml ripo
 
+[Downloadable books](https://github.com/rizo/awesome-ocaml/tree/master/books)
+* Developing Applications With Objective Caml
+*  Think OCaml
+*  Unix System Programming in OCaml
+*  Using, Understanding, and Unraveling OCaml
+
 [Using, Understanding, and Unraveling The OCaml Language](http://pauillac.inria.fr/~remy/cours/appsem/ocaml.pdf) by [Didier Rémy](http://cristal.inria.fr/~remy/)
 
 [Programmation du système Unix en Objective Caml](http://cristal.inria.fr/~remy/poly/system/camlunix/index.html) (in French)
