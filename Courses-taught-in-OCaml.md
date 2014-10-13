@@ -12,3 +12,4 @@
 1. [University of Cambridge (L28)](http://www.cl.cam.ac.uk/teaching/1415/L28/)
 1. [University of Illinois at Urbana-Champaign (CS 421](https://courses.engr.illinois.edu/cs421/)
 1. [University of Wrocław](https://international.uni.wroc.pl/en/course/functional-programming)
+1. [University of Innsbruck (SS6)](http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/schedule.php)
