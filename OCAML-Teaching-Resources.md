@@ -34,7 +34,7 @@
 1. [OPAM quick install](https://opam.ocaml.org/doc/Quick_Install.html)
 1. [Installation Instructions from Real World OCaml book](https://github.com/realworldocaml/book/wiki/Installation-Instructions)
 
-#### installation problems on MacBook Air
+#### Known installation problems on MacBook Air with OS 10.9.5
 
 ### IDEs
 
