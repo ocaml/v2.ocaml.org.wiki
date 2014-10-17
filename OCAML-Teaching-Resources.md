@@ -6,9 +6,9 @@
 
 [Downloadable books](https://github.com/rizo/awesome-ocaml/tree/master/books)
 * Developing Applications With Objective Caml
-*  Think OCaml
-*  Unix System Programming in OCaml
-*  Using, Understanding, and Unraveling OCaml
+* Think OCaml
+* Unix System Programming in OCaml
+* Using, Understanding, and Unraveling OCaml
 
 [Using, Understanding, and Unraveling The OCaml Language](http://pauillac.inria.fr/~remy/cours/appsem/ocaml.pdf) by [Didier Rémy](http://cristal.inria.fr/~remy/)
 
@@ -23,6 +23,7 @@
 
 ### In the browser
 
+1. [A compiler from OCaml bytecode to Javascript](http://ocsigen.github.io/js_of_ocaml/)
 1. [Try OCaml](http://try.ocamlpro.com/)
 1. [Compile OCaml Online](http://www.compileonline.com/compile_ocaml_online.php)
 1. [Codepad](http://codepad.org/)
