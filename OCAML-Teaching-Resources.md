@@ -34,6 +34,8 @@
 1. [OPAM quick install](https://opam.ocaml.org/doc/Quick_Install.html)
 1. [Installation Instructions from Real World OCaml book](https://github.com/realworldocaml/book/wiki/Installation-Instructions)
 
+#### installation problems on MacBook Air
+
 ### IDEs
 
 1. [Turn your editor into a full fledged OCaml IDE](https://opam.ocaml.org/blog/turn-your-editor-into-an-ocaml-ide/)
@@ -69,4 +71,3 @@
 1. [OCaml Core turotials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
 1. [A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 1. [Beginner's guide to OCaml beginner's guides.](http://blog.nullspace.io/beginners-guide-to-ocaml-beginners-guides.html)
-
