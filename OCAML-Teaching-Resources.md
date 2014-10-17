@@ -24,8 +24,8 @@
 ### In the browser
 
 1. [Try OCaml](http://try.ocamlpro.com/)
-1. [http://www.compileonline.com/compile_ocaml_online.php](http://www.compileonline.com/compile_ocaml_online.php)
-1.[Codepad](http://codepad.org/)
+1. [Compile OCaml Online](http://www.compileonline.com/compile_ocaml_online.php)
+1. [Codepad](http://codepad.org/)
 1. [Run OCaml Code Online](https://dbgr.cc/l/ocaml)
 
 ### OCaml installation
