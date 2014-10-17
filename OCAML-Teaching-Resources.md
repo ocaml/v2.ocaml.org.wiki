@@ -14,11 +14,19 @@
 
 [Programmation du système Unix en Objective Caml](http://cristal.inria.fr/~remy/poly/system/camlunix/index.html) (in French)
 
+[A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 
 
 # Lab
 
 ### Toolkits
+
+### In the browser
+
+1. [Try OCaml](http://try.ocamlpro.com/)
+1. [http://www.compileonline.com/compile_ocaml_online.php](http://www.compileonline.com/compile_ocaml_online.php)
+1.[Codepad](http://codepad.org/)
+1. [Run OCaml Code Online](https://dbgr.cc/l/ocaml)
 
 ### OCaml installation
 
@@ -28,6 +36,7 @@
 ### IDEs
 
 1. [Turn your editor into a full fledged OCaml IDE](https://opam.ocaml.org/blog/turn-your-editor-into-an-ocaml-ide/)
+1. [OCaml-Top](http://www.typerex.org/ocaml-top.html)
 1. Eclipse
   * [OcaIDE](http://www.algo-prog.info/ocaide/index.php) [[1](http://www.princeton.edu/~crmarsh/ocaml_dev_environment/)] , [[2](http://www.seas.upenn.edu/~cis120e/ocaml_setup.shtml)]
   * [OCaml Development Tools](http://ocamldt.free.fr/) (OCD)
@@ -51,6 +60,7 @@
 1. [99 Problems (solved) in OCaml](http://ocaml.org/learn/tutorials/99problems.html)
 1. [Examples and Exercises for the book "More OCaml"](https://github.com/johnwhitington/more-ocaml-exercises)
 1. [ From UMass's CS691F Programming languages course](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
+1. [Try OCaml](http://try.ocamlpro.com/)
 
 ### Tutorials
 
