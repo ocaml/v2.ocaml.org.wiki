@@ -13,4 +13,5 @@
 1. [University of Illinois at Urbana-Champaign (CS 421](https://courses.engr.illinois.edu/cs421/)
 1. [University of Wrocław](https://international.uni.wroc.pl/en/course/functional-programming)
 1. [University of Innsbruck (SS6)](http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/schedule.php)
-1. [ Indian Institute of Technology, Delhi (CSL 101) ](http://www.cse.iitd.ernet.in/~ssen/csl101/details.html)(along with Pascal and Java)
+1. [Indian Institute of Technology, Delhi (CSL 101) ](http://www.cse.iitd.ernet.in/~ssen/csl101/details.html)(along with Pascal and Java)
+1. [Rice University (COMP 311)](http://www.cs.rice.edu/~javaplt/311/info.html)
