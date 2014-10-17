@@ -15,3 +15,4 @@
 1. [University of Innsbruck (SS6)](http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/schedule.php)
 1. [Indian Institute of Technology, Delhi (CSL 101) ](http://www.cse.iitd.ernet.in/~ssen/csl101/details.html)(along with Pascal and Java)
 1. [Rice University (COMP 311)](http://www.cs.rice.edu/~javaplt/311/info.html)
+1. [University of Birmingham (focs1112)](https://sites.google.com/site/focs1112/)
