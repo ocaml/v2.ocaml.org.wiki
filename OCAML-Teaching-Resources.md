@@ -16,6 +16,7 @@
 
 [A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 
+[Introduction to Objective Caml, Jason Hickey] (http://courses.cms.caltech.edu/cs134/cs134b/book.pdf)
 
 # Lab
 
