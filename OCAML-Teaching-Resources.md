@@ -74,3 +74,4 @@
 1. [OCaml Core turotials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
 1. [A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 1. [Beginner's guide to OCaml beginner's guides.](http://blog.nullspace.io/beginners-guide-to-ocaml-beginners-guides.html)
+1. [CSE 130: Programming Languages Course](http://cseweb.ucsd.edu/classes/wi11/cse130/)
