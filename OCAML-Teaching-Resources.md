@@ -74,4 +74,4 @@
 1. [OCaml Core turotials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
 1. [A Concise Introduction to Objective Caml](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 1. [Beginner's guide to OCaml beginner's guides.](http://blog.nullspace.io/beginners-guide-to-ocaml-beginners-guides.html)
-1. [CSE 130: Programming Languages Course at UCSA](http://cseweb.ucsd.edu/classes/wi11/cse130/). Click on Lectures (http://cseweb.ucsd.edu/classes/wi11/cse130/) and Discussion Notes (http://cseweb.ucsd.edu/classes/wi11/cse130/) to see material produced by Jeff Meister. Have a look at Lec 7: 01/25 Higher-order functions map and fold, tail recursion (by Zach) for an inspiring introduction into map and fold.
+1. [CSE 130: Programming Languages Course at UCSA](http://cseweb.ucsd.edu/classes/wi11/cse130/). Click on [Lectures] (http://cseweb.ucsd.edu/classes/wi11/cse130/) and [Discussion Notes] (http://cseweb.ucsd.edu/classes/wi11/cse130/) to see material produced by Jeff Meister. Have a look at Lec 7: 01/25 Higher-order functions map and fold, tail recursion (by Zach) for an inspiring introduction into map and fold.
