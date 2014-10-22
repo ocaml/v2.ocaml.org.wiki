@@ -31,7 +31,7 @@ Run and explore OCaml without installing it.
 1. [Codepad](http://codepad.org/)
 1. [Run OCaml Code Online](https://dbgr.cc/l/ocaml)
 
-#### Understanding the OCaml top-level system
+#### Understanding the OCaml top-level (interactive) system
 To use the OCaml top level system effectively it is advisable to understand its inputs and outputs.
  1. [Formal description of OCaml top level system] (http://caml.inria.fr/pub/docs/manual-ocaml-400/manual023.html)
  1. [Explanation of the output of the OCaml top level system ---waiting for contribution]
