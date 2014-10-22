@@ -22,13 +22,18 @@
 
 ### Toolkits
 
-### In the browser
+### In the browser 
 
 1. [A compiler from OCaml bytecode to Javascript](http://ocsigen.github.io/js_of_ocaml/)
 1. [Try OCaml](http://try.ocamlpro.com/)
 1. [Compile OCaml Online](http://www.compileonline.com/compile_ocaml_online.php)
 1. [Codepad](http://codepad.org/)
 1. [Run OCaml Code Online](https://dbgr.cc/l/ocaml)
+
+#### Understanding the OCaml top-level system
+To use the OCaml top level system effectively it is advisable to understand its inputs and outputs.
+ 1. [Formal description of OCaml top level system] (http://caml.inria.fr/pub/docs/manual-ocaml-400/manual023.html)
+ 1. [Explanation of the output of the OCaml top level system ---waiting for contribution]
 
 ### OCaml installation
 
