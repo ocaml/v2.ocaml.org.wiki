@@ -41,7 +41,7 @@ To use the OCaml top level system effectively it is advisable to understand its 
 1. [OPAM quick install](https://opam.ocaml.org/doc/Quick_Install.html)
 1. [Installation Instructions from Real World OCaml book](https://github.com/realworldocaml/book/wiki/Installation-Instructions)
 
-#### Known installation problems
+#### Troubleshooting 
 ##### Linux
 ##### Mac
 ##### Win
