@@ -18,9 +18,6 @@
 
 [Introduction to Objective Caml, by Jason Hickey, 2008] (http://courses.cms.caltech.edu/cs134/cs134b/book.pdf)
 
-## Ten of the most influential publications on Functional Languages---a personal opinion.
-* _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Agu 1978, V.21, N.8._ This article explains the influence of the von Neumann architecture on early programming languages such as Fortran and Algol. The author discusses the impact of the assignment statement on the way computation is conceived in these languages.  
-
 # Lab
 
 ### Toolkits
@@ -89,4 +86,6 @@ To use the OCaml top level system effectively it is advisable to understand its 
 1. [ CIS 500: Software Foundations at UPenn](http://www.seas.upenn.edu/~cis500/cis500-f05/index.html). A Software Fundations course with strong emphasis on Types. The [OCaml Tutorial] (http://www.seas.upenn.edu/~cis500/cis500-f05/resources/seas-ocaml.html) includes a gentle introduction to the OCaml interactive top-level system and compilation in OCaml.
 
 #### Ten of the most influential publications on Functional Languages---a personal opinion.
-* _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Agu 1978, V.21, N.8._ This article explains the influence of the von Neumann architecture on early programming languages such as Fortran and Algol. The author discusses the impact of the assignment statement on the way computation is conceived in these languages. 
+* _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Agu 1978, V.21, N.8._ 
+
+This article explains the influence of the von Neumann architecture on early programming languages such as Fortran and Algol. The author discusses the impact of the assignment statement on the way computation is conceived in these languages. 
