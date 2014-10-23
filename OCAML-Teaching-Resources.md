@@ -18,6 +18,9 @@
 
 [Introduction to Objective Caml, by Jason Hickey, 2008] (http://courses.cms.caltech.edu/cs134/cs134b/book.pdf)
 
+# Ten of the most influential publications on Functional Languages---a personal opinion.
+* _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Agu 1978, V.21, N.8._ This article explains the influence of the von Neumann architecture on early programming languages such as Fortran and Algol. The author discusses the impact of the assignment statement on the way computation is conceived in these languages.  
+
 # Lab
 
 ### Toolkits
