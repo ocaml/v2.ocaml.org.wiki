@@ -87,10 +87,10 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 #### Five of the most influential publications on Functional Languages
 The content and length of this list is based on personal opinion.
-* _A Basis for a Mathematical Theory of Computation. In P. Braffort and D. Hirschberg, editors, Computer Programming and Formal Systems, North-Holland, 1963._
+* _A Basis for a Mathematical Theory of Computation, John McCarthy. In P. Braffort and D. Hirschberg, editors, Computer Programming and Formal Systems, North-Holland, 1963._
 
 This is a seminal article on the topic....
 
-* _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Aug 1978, V.21, N.8._ * _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Aug 1978, V.21, N.8._ 
+* _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs, John Backus. Communications of the ACM, Aug 1978, V.21, N.8._ * _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Aug 1978, V.21, N.8._ 
 
 This article explains the influence of the von Neumann architecture on early programming languages such as Fortran and Algol. The author discusses the impact of the assignment statement on the way computation is conceived in these languages.
