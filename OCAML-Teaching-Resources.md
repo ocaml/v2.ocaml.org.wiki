@@ -85,7 +85,7 @@ To use the OCaml top level system effectively it is advisable to understand its 
 1. [ CS 3110 Fall 2013 :: Data Structures and Functional Programming at Cornell](http://www.cs.cornell.edu/courses/cs3110/2013fa/lecture_notes.php). The lecturing materials explain OCaml on the basis of the fundamental concepts of functional programming languages.
 1. [ CIS 500: Software Foundations at UPenn](http://www.seas.upenn.edu/~cis500/cis500-f05/index.html). A Software Fundations course with strong emphasis on Types. The [OCaml Tutorial] (http://www.seas.upenn.edu/~cis500/cis500-f05/resources/seas-ocaml.html) includes a gentle introduction to the OCaml interactive top-level system and compilation in OCaml.
 
-#### Five of the most influential publications on Functional Languages.
+#### Five of the most influential publications on Functional Languages
 The content and length of this list is based on personal opinion.
 * _Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs. John Backus, Communications of the ACM, Aug 1978, V.21, N.8._ 
 
