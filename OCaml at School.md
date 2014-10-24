@@ -50,3 +50,7 @@ teaching OCaml.
    CIS120 uses OcaIDE and Eclipse.  Examples of what others use would
    be useful.)_
 1. _(Nate and Arjun's tools should be described here)_
+
+## Exercises
+
+_(seems like this would be a good place to list interesting exercises that people have come up with.  I know that I've heard interesting examples of doing concurrency and parallelism using Async, which seemed like they might be worth sharing)_
