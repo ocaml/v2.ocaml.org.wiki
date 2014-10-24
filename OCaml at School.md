@@ -35,8 +35,8 @@ teaching OCaml.
    background.
 1. [Real World OCaml](http://shop.oreilly.com/product/0636920024743.do),
    also available [online](https://realworldocaml.org/).  Not really
-   intended as a textbook, but has been used in a few university
-   classes, including Harvard's CS51.
+   intended as a textbook, and probably not ideal as a first programming book.  But it
+   has been used in a few university classes, including Harvard's CS51.
 1. Jason Hickey's
    [Introduction to Objective Caml](http://files.metaprl.org/doc/ocaml-book.pdf),
    originally developed as lecture notes for Jason's course at Cal
