@@ -88,14 +88,15 @@ To use the OCaml top level system effectively it is advisable to understand its 
 #### Three fundamental concepts of Functional Programming
 To feel at home with OCaml and (any other Functional Language) it helps to have some understanding of types, recursion and Lambda Calculus as these three concepts are at the heart Functional Programming. The following links point to some introductory references.
 
-*_Types_
+* _Types_
 
-*_Recursion:_ A good discussion of how recursion is implemented at compiler level is presented in Section 5-4 (Subprogram Sequence Control, pages 147-178) of Programming Languages: Design and Implementation, Terrance W. Pratt, Prentice Hall, Inc, 1975. 
+* _Recursion:_ A good discussion of how recursion is implemented at compiler level is presented in Section 5-4 (Subprogram Sequence Control, pages 147-178) of Programming Languages: Design and Implementation, Terrance W. Pratt, Prentice Hall, Inc, 1975. 
 
-*_Lambda Calculus_ 
+* _Lambda Calculus_ 
 
 #### Five of the most influential publications on Functional Languages
 The content and length of this list is based on personal opinion.
+
 * _A Basis for a Mathematical Theory of Computation, John McCarthy. In P. Braffort and D. Hirschberg, editors, Computer Programming and Formal Systems, North-Holland, 1963._
 
 This is a seminal article on the topic....
