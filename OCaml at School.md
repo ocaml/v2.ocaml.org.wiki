@@ -11,7 +11,7 @@ add your school here!
 1. [Cornell (CS3110)](http://www.cs.cornell.edu/courses/cs3110/2012sp/courseinfo.php)
 1. [Harvard (CS51)](http://cs51.seas.harvard.edu)
 1. [Indian Institute of Technology, Delhi (CSL 101) ](http://www.cse.iitd.ernet.in/~ssen/csl101/details.html)(along with Pascal and Java)
-1. [Princeton (COS326-12)](http://www.cs.princeton.edu/~dpw/courses/cos326-12/)
+1. [Princeton (COS326)](http://www.cs.princeton.edu/courses/archive/fall14/cos326/)
 1. [Rice University (COMP 311)](http://www.cs.rice.edu/~javaplt/311/info.html)
 1. [UMass (CS691F)](http://people.cs.umass.edu/~arjun/courses/cs691f/)
 1. [UPenn (CIS120) ](http://www.seas.upenn.edu/~cis120/current/)
