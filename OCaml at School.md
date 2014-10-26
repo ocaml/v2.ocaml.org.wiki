@@ -21,6 +21,7 @@ add your school here!
 1. [University of Illinois at Urbana-Champaign (CS 421](https://courses.engr.illinois.edu/cs421/)
 1. [University of Innsbruck (SS6)](http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/schedule.php)
 1. [University of Maryland (CMSC 330)](http://www.cs.umd.edu/class/spring2014/cmsc330/) (along with Ruby, Prolog, Java)
+1. [University of Massachusetts Amherst (CMPSCI631)](http://people.cs.umass.edu/~arjun/teaching/631/)
 1. [University of Wrocław](https://international.uni.wroc.pl/en/course/functional-programming)
 1. [Université Paris-Diderot (pf5)](http://www.pps.univ-paris-diderot.fr/~treinen/teaching/pf5/)
 
