@@ -5,7 +5,7 @@
 [List of books](https://github.com/rizo/awesome-ocaml#books) on Awesome OCaml ripo
 
 [Downloadable books](https://github.com/rizo/awesome-ocaml/tree/master/books)
-* Developing Applications With Objective Caml
+* Developing Applications With Objective Caml. Emmanuel Chailloux and Pascal Manoury and Bruno Pagano
 * Think OCaml
 * Unix System Programming in OCaml
 * Using, Understanding, and Unraveling OCaml
