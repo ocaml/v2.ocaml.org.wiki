@@ -6,7 +6,8 @@
 
 [Downloadable books](https://github.com/rizo/awesome-ocaml/tree/master/books)
 * Developing Applications With Objective Caml. By Emmanuel Chailloux and Pascal Manoury and Bruno Pagano
-* Think OCaml
+* Think OCaml: How to Think Like a (Functional) Computer Scientist, by Allen Downey and Nicholas Monje. 
+  
 * Unix System Programming in OCaml
 * Using, Understanding, and Unraveling OCaml
 
