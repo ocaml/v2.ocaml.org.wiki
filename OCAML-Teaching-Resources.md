@@ -83,7 +83,7 @@ To use the OCaml top level system effectively it is advisable to understand its 
 1. [Beginner's guide to OCaml beginner's guides.](http://blog.nullspace.io/beginners-guide-to-ocaml-beginners-guides.html)
 1. [CSE 130: Programming Languages Course at UCSA](http://cseweb.ucsd.edu/classes/wi11/cse130/). Click on [Lectures] (http://cseweb.ucsd.edu/classes/wi11/cse130/) and [Discussion Notes] (http://cseweb.ucsd.edu/classes/wi11/cse130/). Have a look at Lec 7 (a pp presentation by Zach) for an inspiring introduction into map and fold.
 1. [ CS 3110 Fall 2013 :: Data Structures and Functional Programming at Cornell](http://www.cs.cornell.edu/courses/cs3110/2013fa/lecture_notes.php). The lecturing materials explain OCaml on the basis of the fundamental concepts of functional programming languages.
-1. [ CIS 500: Software Foundations at UPenn](http://www.seas.upenn.edu/~cis500/cis500-f05/index.html). A Software Fundations course with strong emphasis on Types. The [OCaml Tutorial] (http://www.seas.upenn.edu/~cis500/cis500-f05/resources/seas-ocaml.html) includes a gentle introduction to the OCaml interactive top-level system and compilation in OCaml.
+1. [ CIS 500: Software Foundations at UPenn](http://www.seas.upenn.edu/~cis500/cis500-f05/index.html). A Software Foundations course with strong emphasis on Types. The [OCaml Tutorial] (http://www.seas.upenn.edu/~cis500/cis500-f05/resources/seas-ocaml.html) includes a gentle introduction to the OCaml interactive top-level system and compilation in OCaml.
 
 #### Three fundamental concepts of Functional Programming
 To feel at home with OCaml and (any other Functional Language) it helps to have some understanding of types, recursion and Lambda Calculus as these three concepts are at the heart Functional Programming. The following links point to some introductory references.
@@ -92,7 +92,7 @@ To feel at home with OCaml and (any other Functional Language) it helps to have 
 
 * _Recursion:_ A good discussion of how recursion is implemented at compiler level is presented in Section 5-4 (Subprogram Sequence Control, pages 147-178) of Programming Languages: Design and Implementation, Terrance W. Pratt, Prentice Hall, Inc, 1975. 
 
-* _Lambda Calculus:_  [A Tutorial Introduction to the Lambda Calculus](http://www.utdallas.edu/~gupta/courses/apl/lambda.pdf), Raul Rojas, FU Berlin, WS-97/98, is a concise introduction to Lambda Calculus.
+* _Lambda Calculus:_  [A Tutorial Introduction to the Lambda  Calculus](http://www.utdallas.edu/~gupta/courses/apl/lambda.pdf), Rojas, FU Berlin, WS-97/98, is a concise introduction to Lambda Calculus.
 
 #### Five of the most influential publications on Functional Languages
 The content and length of this list is based on personal opinion.
