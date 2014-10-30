@@ -92,7 +92,7 @@ To feel at home with OCaml and (any other Functional Language) it helps to have 
 
 * _Recursion:_ A good discussion of how recursion is implemented at compiler level is presented in Section 5-4 (Subprogram Sequence Control, pages 147-178) of Programming Languages: Design and Implementation, Terrance W. Pratt, Prentice Hall, Inc, 1975. 
 
-* _Lambda Calculus_  [A Tutorial Introduction to the Lambda Calculus](http://www.utdallas.edu/~gupta/courses/apl/lambda.pdf) Raul Rojas, FU Berlin, WS-97/98 is a concise introduction to Lambda Calculus.
+* _Lambda Calculus:_  [A Tutorial Introduction to the Lambda Calculus](http://www.utdallas.edu/~gupta/courses/apl/lambda.pdf), Raul Rojas, FU Berlin, WS-97/98, is a concise introduction to Lambda Calculus.
 
 #### Five of the most influential publications on Functional Languages
 The content and length of this list is based on personal opinion.
