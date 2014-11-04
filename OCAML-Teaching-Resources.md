@@ -92,7 +92,9 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 1. [ CIS 500: Software Foundations, at University of Pennsyvania](http://www.seas.upenn.edu/~cis500/cis500-f05/index.html). A Software Foundations course with strong emphasis on Types. The [OCaml Tutorial] (http://www.seas.upenn.edu/~cis500/cis500-f05/resources/seas-ocaml.html) includes a gentle introduction to the OCaml interactive top-level system and compilation in OCaml.
 
-1. [ Tutorial: OCaml for scientific computation, at University of Southampton ] (http://www.southampton.ac.uk/~fangohr/software/ocamltutorial/). Lecture 2 (Functions) includes an in-depth discussion of the concept of functions in programming languages. 
+1. [Tutorial: OCaml for scientific computation, at University of Southampton] (http://www.southampton.ac.uk/~fangohr/software/ocamltutorial/). Lecture 2 (Functions) includes an in-depth discussion of the concept of functions in programming languages. 
+
+1. [OCaml for the Skeptical, at University of Chicago](http://www2.lib.uchicago.edu/keith/ocaml-class/home.html). The [Course Material] (http://www2.lib.uchicago.edu/keith/ocaml-class/class-01.html) link takes you to _OCaml in a Nutshell_ where you will find a tutorial. The Compiling and Running Programs has some examples of compilation with command line options and discusses some make-like tools that look after dependencies.
 
 #### Three fundamental concepts of Functional Programming
 To feel at home with OCaml and (any other Functional Language) it helps to have some understanding of types, recursion and Lambda Calculus as these three concepts are at the heart Functional Programming. The following links point to some introductory references.
