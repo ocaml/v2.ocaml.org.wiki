@@ -60,7 +60,7 @@ To use the OCaml top level system effectively it is advisable to understand its 
   * [Emacs from scratch](https://github.com/the-lambda-church/merlin/wiki/emacs-from-scratch)
 1. VIM with OCaml 
   * [Intellisense for OCaml with Vim and Merlin](http://anil.recoil.org/2013/10/03/merlin-and-vim.html)
-  * [Vim from scartch](https://github.com/the-lambda-church/merlin/wiki/vim-from-scratch)
+  * [Vim from scratch](https://github.com/the-lambda-church/merlin/wiki/vim-from-scratch)
 
 
 ### VM images
