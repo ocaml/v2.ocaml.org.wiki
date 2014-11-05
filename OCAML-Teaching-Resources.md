@@ -100,6 +100,9 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 1. [Functional, at University of Wroclaw] (https://www.ii.uni.wroc.pl/~lukstafi/pmwiki/index.php?n=Functional.Functional) The focus of the course is on the foundations of Functional Programming. They use OCaml as an example of a funcional language. The Lectures and assigned material section contains examples of OCaml code with explanation of fundamental concepts such as type inference.
 
+#### Tutorials in other languages
+1. [Introduction to OCaml] (http://habrahabr.ru/post/108529/) This is a basic introduction to OCaml in Russian.
+
 #### Three fundamental concepts of Functional Programming
 To feel at home with OCaml and (any other Functional Language) it helps to have some understanding of types, recursion and Lambda Calculus as these three concepts are at the heart Functional Programming. The following links point to some introductory references.
 
