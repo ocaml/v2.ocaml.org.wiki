@@ -103,6 +103,8 @@ To use the OCaml top level system effectively it is advisable to understand its 
 #### Tutorials in other languages
 1. [Introduction to OCaml] (http://habrahabr.ru/post/108529/) This is a basic introduction to OCaml in Russian.
 
+1. [Metodologias de Programacion: Programacion Funcional], at Universidad Veracruzana, Mexico](http://www.uv.mx/aguerra/mpii.html). This is Functional Programming course. Teaching materials are in Spanish. 
+
 #### Three fundamental concepts of Functional Programming
 To feel at home with OCaml and (any other Functional Language) it helps to have some understanding of types, recursion and Lambda Calculus as these three concepts are at the heart Functional Programming. The following links point to some introductory references.
 
