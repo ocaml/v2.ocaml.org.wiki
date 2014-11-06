@@ -88,7 +88,7 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 1. [CSE 130: Programming Languages Course, at University of California San Diego](http://cseweb.ucsd.edu/classes/wi11/cse130/). Click on [Lectures] (http://cseweb.ucsd.edu/classes/wi11/cse130/) and [Discussion Notes] (http://cseweb.ucsd.edu/classes/wi11/cse130/). Have a look at Lec 7 (a pp presentation by Zach) for an inspiring introduction into map and fold.
 
-1. [ CS 3110 Fall 2013 :: Data Structures and Functional Programming, at Cornell University](http://www.cs.cornell.edu/courses/cs3110/2013fa/lecture_notes.php). The lecturing materials explain OCaml on the basis of the fundamental concepts of functional programming languages.
+1. [ CS 3110 Fall 2013 :: Data Structures and Functional Programming, at Cornell University](http://www.cs.cornell.edu/courses/cs3110/2013fa/lecture_notes.php). The lecturing materials explain OCaml on the basis of the fundamental concepts of functional programming languages. For instance [Lecture 4] (http://www.cs.cornell.edu/courses/CS3110/2011sp/lectures/lec04-types/types.htm) includes an excellent discussion of parameterized variant types.
 
 1. [ CIS 500: Software Foundations, at University of Pennsyvania](http://www.seas.upenn.edu/~cis500/cis500-f05/index.html). A Software Foundations course with strong emphasis on Types. The [OCaml Tutorial] (http://www.seas.upenn.edu/~cis500/cis500-f05/resources/seas-ocaml.html) includes a gentle introduction to the OCaml interactive top-level system and compilation in OCaml.
 
