@@ -2,7 +2,7 @@
 
 [List of OCAML books](https://ocaml.org/learn/books.html) [[More books](https://github.com/rizo/awesome-ocaml/tree/master/books)]
 
-[List of books](https://github.com/rizo/awesome-ocaml#books) on Awesome OCaml ripo
+[List of books](https://github.com/rizo/awesome-ocaml#books) on Awesome OCaml repo
 
 [Downloadable books](https://github.com/rizo/awesome-ocaml/tree/master/books)
 * Developing Applications With Objective Caml. By Emmanuel Chailloux and Pascal Manoury and Bruno Pagano
