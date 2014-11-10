@@ -105,6 +105,8 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 1. [Metodologias de Programacion: Programacion Funcional, at Universidad Veracruzana, Mexico](http://www.uv.mx/aguerra/mpii.html). This is a Functional Programming course based on OCaml and Lisp. The teaching materials (Notas) are in Spanish (**en Español**) and explained with the level of details and depth of book chapters.
 
+1. [Introduction au langage OCaml](http://form-ocaml.forge.ocamlcore.org/) in french
+
 #### Three fundamental concepts of Functional Programming
 To feel at home with OCaml and (any other Functional Language) it helps to have some understanding of types, recursion and Lambda Calculus as these three concepts are at the heart Functional Programming. The following links point to some introductory references.
 
