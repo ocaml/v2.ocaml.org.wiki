@@ -14,7 +14,7 @@ add your school here!
 1. [Princeton (COS326)](http://www.cs.princeton.edu/courses/archive/fall14/cos326/)
 1. [Rice University (COMP 311)](http://www.cs.rice.edu/~javaplt/311/info.html)
 1. [UMass (CS691F)](http://people.cs.umass.edu/~arjun/courses/cs691f/)
-1. [UPenn (CIS120) ](http://www.seas.upenn.edu/~cis120/current/)
+1. UPenn [ (CIS120) ](http://www.seas.upenn.edu/~cis120/current/) [ (CIS341) ] (http://www.cis.upenn.edu/~cis341/current/)
 1. [University of Birmingham (focs1112)](https://sites.google.com/site/focs1112/)
 1. [University of California, San Diego (cse130-a/)](http://cseweb.ucsd.edu/classes/wi13/cse130-a/) (along with Python and Prolog)
 1. [University of Cambridge (L28)](http://www.cl.cam.ac.uk/teaching/1415/L28/)
