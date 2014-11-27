@@ -35,8 +35,8 @@ Run and explore OCaml without installing it.
 #### Understanding the OCaml top-level (interactive) system
 To use the OCaml top level system effectively it is advisable to understand its inputs and outputs.
  1. [Formal description of OCaml top level system] (http://caml.inria.fr/pub/docs/manual-ocaml-400/manual023.html)
- 1. [Explanation of the output of the OCaml top level system ---waiting for contribution]
- 1. [QUICKSTART--The most important ways to use findlib (http://projects.camlcity.org/projects/dl/findlib-1.3.1/doc/guide-html/quickstart.html). This page shows how findlib works and how to use it from the top-leven and ocamlfind level.
+ 1. [Explanation of the output of the OCaml top level system] ---waiting for contribution.
+ 1. [QUICKSTART--The most important ways to use findlib] (http://projects.camlcity.org/projects/dl/findlib-1.3.1/doc/guide-html/quickstart.html). This page shows how findlib works and how to use it from the top-leven and ocamlfind level.
 
 ### OCaml installation
 
