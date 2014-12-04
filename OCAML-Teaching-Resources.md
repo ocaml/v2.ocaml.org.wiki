@@ -81,7 +81,7 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 1. [ From UMass's CS691F Programming languages course, at University of Massachusetts Amherst](http://people.cs.umass.edu/~arjun/courses/cs691f/assignments/ocaml-tutorial.html)
 
-1. [OCaml Core turotials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
+1. [OCaml Core tutorials](http://mirror.ocamlcore.org/ocaml-tutorial.org/)
 
 1. [A Concise Introduction to Objective Caml, at Villanova University](http://www.csc.villanova.edu/~dmatusze/resources/ocaml/ocaml.html)
 
@@ -100,6 +100,8 @@ To use the OCaml top level system effectively it is advisable to understand its 
 1. [COS 326 Functional Programming, at Princeton University] (http://www.cs.princeton.edu/~dpw/courses/cos326-12/info). The [Lectures] (http://www.cs.princeton.edu/~dpw/courses/cos326-12/lectures) link takes you to lectures slides.
 
 1. [Functional, at University of Wroclaw] (https://www.ii.uni.wroc.pl/~lukstafi/pmwiki/index.php?n=Functional.Functional) The focus of the course is on the foundations of Functional Programming. They use OCaml as an example of a funcional language. The Lectures and assigned material section contains examples of OCaml code with explanation of fundamental concepts such as type inference.
+
+1. [Programming in OCAML, at University of Innsbruck] (http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/schedule.php). The slides include a gentle introduction to Ocaml. For instance, [transparences 2-up](http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/content/w2-1x2.pdf) explain the use of the Formatter module in the printing data structures.
 
 #### Tutorials in other languages
 1. [Introduction to OCaml] (http://habrahabr.ru/post/108529/) This is a basic introduction to OCaml in Russian (**на русском языке**). 
