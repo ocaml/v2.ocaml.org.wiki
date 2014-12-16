@@ -103,6 +103,8 @@ To use the OCaml top level system effectively it is advisable to understand its 
 
 1. [Programming in OCAML, at University of Innsbruck] (http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/schedule.php). The slides include a gentle introduction to Ocaml. For instance, [transparences 2-up](http://cl-informatik.uibk.ac.at/teaching/ss06/ocaml/content/w2-1x2.pdf) explain the use of the Formatter module in the printing data structures.
 
+1. [Theory of Programming Languages, at Wellesley College] (http://cs.wellesley.edu/~cs251/). OCaml is used to teach fundamental concepts (syntax, naming, state, data control, concurrency, nondeterminism, and types) of programming languages.
+
 #### Tutorials in other languages
 1. [Introduction to OCaml] (http://habrahabr.ru/post/108529/) This is a basic introduction to OCaml in Russian (**на русском языке**). 
 
