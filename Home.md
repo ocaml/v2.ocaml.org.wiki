@@ -2,4 +2,6 @@
 
 * [[Ocaml.org design]]
 
+* [[GSoC application]] : WIP application for GSoC
+
 * [[GSoC ideas]] : Ideas for Google Summer of Code
