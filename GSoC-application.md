@@ -1,4 +1,4 @@
-1. # GSoC Application #
+# GSoC Application #
 
 This is a WIP application for Google Summer of Code. Even if we've passed the deadline, it's good to keep this maintained for next time.
 
