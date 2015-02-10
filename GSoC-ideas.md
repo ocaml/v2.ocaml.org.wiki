@@ -6,4 +6,8 @@ Feel free to propose ideas on this page. Even if we GSoC is far away, it's alway
 
 ## Project Ideas ##
 
-* Dummy
+* package 42 libraries into opam
+* Android support for OCaml.
+* Replace the backend of GLSurf (which currently generates C code and
+compiles it with GCC) with a generic library that uses LLVM for
+run-time compilation of generated code.        
