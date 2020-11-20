@@ -1,5 +1,4 @@
 # Possible tasks (will become github issues when actively being worked on)
-* Install gatsby, create initial project using tutorial as guide
 * Add a few markdown files
 * Switch to use a gatbsy starter/theme
 * Add some landing page content
